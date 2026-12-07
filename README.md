@@ -81,7 +81,8 @@ demo.launch()
 ```
 
 ### OUTPUT:
-<img width="1387" height="820" alt="image" src="https://github.com/user-attachments/assets/3d86e8ca-7112-4676-b30c-6ccced8b6400" />
+<img width="1026" height="616" alt="image" src="https://github.com/user-attachments/assets/5bbf8e92-59f8-4e70-8cf7-ffbb919d4886" />
+
 
 
 ### RESULT:
